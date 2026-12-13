@@ -1,0 +1,9 @@
+category,monthly_budget,amount,remaining,budget_status
+Food,6000,4784.39,1215.6099999999997,Within budget
+Transport,2500,4467.14,-1967.1400000000003,OVER BUDGET
+Shopping,4000,2850.25,1149.75,Within budget
+Bills,3500,493.02,3006.98,Within budget
+Health,2000,2792.46,-792.46,OVER BUDGET
+Entertainment,1800,0.0,1800.0,Within budget
+Education,4000,0.0,4000.0,Within budget
+Other,1500,1460.16,39.83999999999992,Within budget

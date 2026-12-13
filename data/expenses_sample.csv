@@ -1,0 +1,184 @@
+expense_id,expense_date,merchant,category,amount,payment_method,purpose,transaction_type
+EXP0001,2025-10-22,Fresh Mart,Food,1620.11,Net Banking,College,Expense
+EXP0002,2025-11-17,Auto Ride,Transport,335.01,Net Banking,College,Expense
+EXP0003,2025-12-31,Auto Ride,Transport,265.15,UPI,Household,Expense
+EXP0004,2026-01-20,Spice House,Food,201.75,Net Banking,College,Expense
+EXP0005,2026-02-28,Pharmacy,Health,1461.26,Net Banking,College,Expense
+EXP0006,2026-03-15,Internet Service,Bills,2034.04,Net Banking,Personal,Expense
+EXP0007,2026-04-25,Stationery Shop,Shopping,1337.97,Card,Personal,Expense
+EXP0008,2026-05-05,Electricity Board,Bills,-960.44,UPI,Household,Refund
+EXP0009,2026-06-16,Game Store,Entertainment,929.68,Card,Personal,Expense
+EXP0010,2026-07-08,Food Corner,Food,881.48,Card,College,Expense
+EXP0011,2026-08-10,Stationery Shop,Shopping,584.16,Cash,College,Expense
+EXP0012,2026-09-22,Clinic,Health,212.92,UPI,College,Expense
+EXP0013,2025-10-03,Clothing Hub,Shopping,856.12,Net Banking,Household,Expense
+EXP0014,2025-11-09,Daily Dairy,Food,297.36,UPI,Personal,Expense
+EXP0015,2025-12-20,Stationery Shop,Shopping,1796.77,Card,Personal,Expense
+EXP0016,2026-01-29,Metro Card,Transport,1202.38,Cash,College,Expense
+EXP0017,2026-02-07,City Bus,Transport,-288.38,UPI,Personal,Refund
+EXP0018,2026-03-10,Online Store,Shopping,1372.93,Cash,Household,Expense
+EXP0019,2026-04-29,Fitness Center,Health,1349.21,Cash,Household,Expense
+EXP0020,2026-05-17,Clothing Hub,Shopping,1500.75,Card,Personal,Expense
+EXP0021,2026-06-15,Online Learning,Education,1600.09,Net Banking,Household,Expense
+EXP0022,2026-07-13,Electricity Board,Bills,614.8,UPI,Household,Expense
+EXP0023,2026-08-22,Mobile Recharge,Bills,1453.94,Cash,College,Expense
+EXP0024,2026-09-12,Online Store,Shopping,1337.31,Cash,Personal,Expense
+EXP0025,2025-10-08,Metro Card,Transport,1753.34,UPI,Personal,Expense
+EXP0026,2025-11-19,Online Store,Shopping,1311.3,Card,Household,Expense
+EXP0027,2025-12-24,Clothing Hub,Shopping,137.23,Cash,Personal,Expense
+EXP0028,2026-01-19,Music Subscription,Entertainment,300.71,Net Banking,Household,Expense
+EXP0029,2026-02-08,Auto Ride,Transport,1430.68,Card,College,Expense
+EXP0030,2026-03-15,Online Learning,Education,1284.41,Net Banking,Personal,Expense
+EXP0031,2026-04-07,Electricity Board,Bills,1003.83,Net Banking,Personal,Expense
+EXP0032,2026-05-17,City Bus,Transport,1071.14,UPI,College,Expense
+EXP0033,2026-06-14,Internet Service,Bills,698.62,Net Banking,Personal,Expense
+EXP0034,2026-07-09,Fitness Center,Health,834.75,UPI,Household,Expense
+EXP0035,2026-08-08,Music Subscription,Entertainment,1695.41,Card,Household,Expense
+EXP0036,2026-09-17,Metro Card,Transport,1742.91,Card,Personal,Expense
+EXP0037,2025-10-06,Fuel Station,Transport,112.54,Cash,Personal,Expense
+EXP0038,2025-11-10,Cafe Aroma,Food,201.39,UPI,Personal,Expense
+EXP0039,2025-12-02,Mobile Recharge,Bills,1291.58,UPI,College,Expense
+EXP0040,2026-01-23,Clothing Hub,Shopping,720.65,UPI,Household,Expense
+EXP0041,2026-02-02,Food Corner,Food,1676.43,Net Banking,College,Expense
+EXP0042,2026-03-09,Fitness Center,Health,882.87,Card,Personal,Expense
+EXP0043,2026-04-20,Cafe Aroma,Food,1378.32,Card,Household,Expense
+EXP0044,2026-05-16,Music Subscription,Entertainment,123.2,Card,Household,Expense
+EXP0045,2026-06-20,Online Learning,Education,1697.88,UPI,Personal,Expense
+EXP0046,2026-07-09,Spice House,Food,1192.57,Net Banking,Personal,Expense
+EXP0047,2026-08-18,Spice House,Food,1106.59,Card,College,Expense
+EXP0048,2026-09-17,Cafe Aroma,Food,1210.5,UPI,Household,Expense
+EXP0049,2025-10-09,Movie Theatre,Entertainment,1527.59,UPI,Household,Expense
+EXP0050,2025-11-21,Fuel Station,Transport,1668.4,Cash,Household,Expense
+EXP0051,2025-12-29,College Supplies,Education,2289.97,Cash,Personal,Expense
+EXP0052,2026-01-16,Daily Dairy,Food,1542.46,Card,Personal,Expense
+EXP0053,2026-02-23,Pharmacy,Health,1103.67,UPI,College,Expense
+EXP0054,2026-03-22,Spice House,Food,762.43,Net Banking,Personal,Expense
+EXP0055,2026-04-05,Miscellaneous Shop,Other,1553.91,Card,College,Expense
+EXP0056,2026-05-16,College Supplies,Education,903.77,Cash,Household,Expense
+EXP0057,2026-06-16,Fuel Station,Transport,1768.07,UPI,Personal,Expense
+EXP0058,2026-07-18,Pharmacy,Health,705.83,Card,Household,Expense
+EXP0059,2026-08-20,Spice House,Food,582.3,Cash,College,Expense
+EXP0060,2026-09-21,Metro Card,Transport,774.03,UPI,Household,Expense
+EXP0061,2025-10-12,Music Subscription,Entertainment,348.62,Cash,Household,Expense
+EXP0062,2025-11-13,Book Store,Shopping,392.27,Net Banking,College,Expense
+EXP0063,2025-12-29,Metro Card,Transport,961.24,Net Banking,Personal,Expense
+EXP0064,2026-01-11,Clothing Hub,Shopping,977.19,Cash,Personal,Expense
+EXP0065,2026-02-18,Internet Service,Bills,1107.56,Cash,Personal,Expense
+EXP0066,2026-03-18,Online Learning,Education,1478.46,UPI,Personal,Expense
+EXP0067,2026-04-25,Clinic,Health,876.53,Cash,Household,Expense
+EXP0068,2026-05-10,Spice House,Food,825.33,Card,Household,Expense
+EXP0069,2026-06-06,Online Learning,Education,-656.32,Cash,Household,Refund
+EXP0070,2026-07-29,Auto Ride,Transport,1212.87,Cash,Personal,Expense
+EXP0071,2026-08-26,Electricity Board,Bills,812.74,Card,College,Expense
+EXP0072,2026-09-16,Metro Card,Transport,967.22,Cash,College,Expense
+EXP0073,2025-10-28,Spice House,Food,500.89,Card,Personal,Expense
+EXP0074,2025-11-09,Online Learning,Education,1246.68,Net Banking,Household,Expense
+EXP0075,2025-12-06,Clinic,Health,270.08,Card,Household,Expense
+EXP0076,2026-01-05,Electricity Board,Bills,1844.63,Card,Household,Expense
+EXP0077,2026-02-05,Book Store,Shopping,932.37,UPI,Household,Expense
+EXP0078,2026-03-27,Game Store,Entertainment,301.96,Net Banking,Household,Expense
+EXP0079,2026-04-02,Book Store,Shopping,1655.11,Card,College,Expense
+EXP0080,2026-05-18,Online Store,Shopping,1306.61,Card,College,Expense
+EXP0081,2026-06-30,Local Vendor,Other,412.98,Net Banking,Personal,Expense
+EXP0082,2026-07-26,Internet Service,Bills,1119.77,Card,Household,Expense
+EXP0083,2026-08-31,Clothing Hub,Shopping,1188.05,Cash,College,Expense
+EXP0084,2026-09-12,Food Corner,Food,594.94,Net Banking,Household,Expense
+EXP0085,2025-10-07,College Supplies,Education,2022.19,Net Banking,College,Expense
+EXP0086,2025-11-12,Fuel Station,Transport,321.22,Card,College,Expense
+EXP0087,2025-12-12,Movie Theatre,Entertainment,365.43,Net Banking,College,Expense
+EXP0088,2026-01-14,Cafe Aroma,Food,395.86,Cash,Household,Expense
+EXP0089,2026-02-26,Spice House,Food,915.19,UPI,College,Expense
+EXP0090,2026-03-07,Fuel Station,Transport,1545.17,Cash,College,Expense
+EXP0091,2026-04-04,Cafe Aroma,Food,625.65,Cash,Household,Expense
+EXP0092,2026-05-07,Fuel Station,Transport,1360.82,Cash,Household,Expense
+EXP0093,2026-06-17,Online Learning,Education,-400.33,Cash,Personal,Refund
+EXP0094,2026-07-07,Music Subscription,Entertainment,1415.87,Net Banking,Household,Expense
+EXP0095,2026-08-27,Book Store,Shopping,246.34,Card,Household,Expense
+EXP0096,2026-09-20,Food Corner,Food,1432.65,Cash,College,Expense
+EXP0097,2025-10-09,Daily Dairy,Food,1716.74,Card,Personal,Expense
+EXP0098,2025-11-07,Internet Service,Bills,629.26,Cash,Personal,Expense
+EXP0099,2025-12-14,City Bus,Transport,1330.67,UPI,College,Expense
+EXP0100,2026-01-05,Clothing Hub,Shopping,1442.6,Card,Personal,Expense
+EXP0101,2026-02-13,College Supplies,Education,1033.41,Cash,Household,Expense
+EXP0102,2026-03-12,Local Vendor,Other,1235.5,Net Banking,Household,Expense
+EXP0103,2026-04-08,Electricity Board,Bills,880.98,Net Banking,Household,Expense
+EXP0104,2026-05-14,Food Corner,Food,1089.87,Card,College,Expense
+EXP0105,2026-06-25,Metro Card,Transport,658.5,Card,Personal,Expense
+EXP0106,2026-07-18,Online Store,Shopping,1268.25,UPI,Household,Expense
+EXP0107,2026-08-02,Fitness Center,Health,637.48,Cash,College,Expense
+EXP0108,2026-09-10,Fresh Mart,Food,1546.3,Cash,Personal,Expense
+EXP0109,2025-10-23,Miscellaneous Shop,Other,497.25,Card,Household,Expense
+EXP0110,2025-11-22,City Bus,Transport,737.48,Net Banking,College,Expense
+EXP0111,2025-12-09,Spice House,Food,1007.24,Cash,Household,Expense
+EXP0112,2026-01-19,Spice House,Food,1622.13,Net Banking,Household,Expense
+EXP0113,2026-02-11,City Bus,Transport,1155.72,Card,College,Expense
+EXP0114,2026-03-14,Mobile Recharge,Bills,914.69,UPI,Personal,Expense
+EXP0115,2026-04-16,Music Subscription,Entertainment,910.36,Card,College,Expense
+EXP0116,2026-05-06,Online Store,Shopping,349.45,Card,College,Expense
+EXP0117,2026-06-15,Fresh Mart,Food,1637.2,Cash,College,Expense
+EXP0118,2026-07-01,Auto Ride,Transport,1272.95,UPI,Household,Expense
+EXP0119,2026-08-05,Fuel Station,Transport,824.52,Card,Household,Expense
+EXP0120,2026-09-13,Clothing Hub,Shopping,1512.94,Net Banking,Personal,Expense
+EXP0121,2025-10-08,General Store,Other,1703.99,Cash,Household,Expense
+EXP0122,2025-11-25,Food Corner,Food,548.56,UPI,Household,Expense
+EXP0123,2025-12-11,Online Store,Shopping,383.92,Card,Personal,Expense
+EXP0124,2026-01-28,Online Learning,Education,1830.07,Net Banking,Household,Expense
+EXP0125,2026-02-01,Daily Dairy,Food,916.45,Cash,Personal,Expense
+EXP0126,2026-03-05,Fuel Station,Transport,818.15,Net Banking,College,Expense
+EXP0127,2026-04-21,Clothing Hub,Shopping,-467.64,Cash,Personal,Refund
+EXP0128,2026-05-12,Fuel Station,Transport,785.12,Card,Household,Expense
+EXP0129,2026-06-06,Electricity Board,Bills,689.3,UPI,Personal,Expense
+EXP0130,2026-07-15,Course Platform,Education,1305.77,Cash,Household,Expense
+EXP0131,2026-08-06,Pharmacy,Health,190.69,Cash,College,Expense
+EXP0132,2026-09-15,Fitness Center,Health,1358.82,Net Banking,Personal,Expense
+EXP0133,2025-10-29,Fresh Mart,Food,116.89,Cash,Personal,Expense
+EXP0134,2025-11-08,Electricity Board,Bills,1125.19,Net Banking,Household,Expense
+EXP0135,2025-12-29,Daily Dairy,Food,360.7,Cash,Household,Expense
+EXP0136,2026-01-31,Online Store,Shopping,283.44,Net Banking,College,Expense
+EXP0137,2026-02-28,Book Store,Shopping,-259.76,UPI,Household,Refund
+EXP0138,2026-03-28,Auto Ride,Transport,720.59,UPI,Personal,Expense
+EXP0139,2026-04-09,Auto Ride,Transport,887.9,Net Banking,College,Expense
+EXP0140,2026-05-22,Mobile Recharge,Bills,723.16,Net Banking,Personal,Expense
+EXP0141,2026-06-11,Online Store,Shopping,1281.21,UPI,College,Expense
+EXP0142,2026-07-29,Stationery Shop,Shopping,1696.22,Net Banking,College,Expense
+EXP0143,2026-08-25,College Supplies,Education,1608.95,Card,Personal,Expense
+EXP0144,2026-09-18,Mobile Recharge,Bills,-882.81,UPI,College,Refund
+EXP0145,2025-10-23,Internet Service,Bills,2026.95,Card,Household,Expense
+EXP0146,2025-11-14,Fresh Mart,Food,422.92,Cash,College,Expense
+EXP0147,2025-12-23,Fresh Mart,Food,1456.19,Card,Personal,Expense
+EXP0148,2026-01-13,Daily Dairy,Food,875.26,Card,Household,Expense
+EXP0149,2026-02-26,Clothing Hub,Shopping,889.17,Card,Personal,Expense
+EXP0150,2026-03-09,Fuel Station,Transport,1795.46,Cash,Household,Expense
+EXP0151,2026-04-05,Food Corner,Food,422.15,Net Banking,College,Expense
+EXP0152,2026-05-13,College Supplies,Education,1521.93,Cash,College,Expense
+EXP0153,2026-06-25,Book Store,Shopping,805.01,UPI,Personal,Expense
+EXP0154,2026-07-31,Fresh Mart,Food,1665.52,UPI,College,Expense
+EXP0155,2026-08-11,Fitness Center,Health,260.49,Net Banking,Household,Expense
+EXP0156,2026-09-06,City Bus,Transport,982.98,Cash,College,Expense
+EXP0157,2025-10-25,Electricity Board,Bills,1719.01,UPI,College,Expense
+EXP0158,2025-11-26,Electricity Board,Bills,1987.48,Cash,Personal,Expense
+EXP0159,2025-12-14,College Supplies,Education,809.57,Cash,Household,Expense
+EXP0160,2026-01-20,Pharmacy,Health,746.82,UPI,Personal,Expense
+EXP0161,2026-02-19,Miscellaneous Shop,Other,311.05,UPI,College,Expense
+EXP0162,2026-03-07,Fitness Center,Health,1144.68,Cash,Household,Expense
+EXP0163,2026-04-05,Cafe Aroma,Food,1046.47,UPI,Personal,Expense
+EXP0164,2026-05-31,Clothing Hub,Shopping,1467.8,Cash,College,Expense
+EXP0165,2026-06-23,Clothing Hub,Shopping,788.81,Net Banking,College,Expense
+EXP0166,2026-07-03,Fitness Center,Health,982.09,UPI,College,Expense
+EXP0167,2026-08-28,Online Learning,Education,362.49,Card,Household,Expense
+EXP0168,2026-09-03,Mobile Recharge,Bills,1375.83,Cash,Personal,Expense
+EXP0169,2025-10-17,Clothing Hub,Shopping,1789.3,UPI,Household,Expense
+EXP0170,2025-11-21,Internet Service,Bills,2126.55,Cash,Personal,Expense
+EXP0171,2025-12-24,Spice House,Food,1450.11,Net Banking,Household,Expense
+EXP0172,2026-01-25,General Store,Other,1787.82,Card,Household,Expense
+EXP0173,2026-02-10,Stationery Shop,Shopping,1731.11,Net Banking,Personal,Expense
+EXP0174,2026-03-25,Spice House,Food,1491.71,Cash,Household,Expense
+EXP0175,2026-04-15,Fresh Mart,Food,1207.41,UPI,Household,Expense
+EXP0176,2026-05-28,Metro Card,Transport,492.62,Net Banking,College,Expense
+EXP0177,2026-06-22,Electricity Board,Bills,1478.28,Card,Household,Expense
+EXP0178,2026-07-27,Local Vendor,Other,1372.87,UPI,Household,Expense
+EXP0179,2026-08-30,City Bus,Transport,431.78,Card,College,Expense
+EXP0180,2026-09-25,Pharmacy,Health,1220.72,Cash,College,Expense
+EXP0181,2026-09-24,Unknown Merchant 1,,462.98,UPI,Personal,Expense
+EXP0182,2026-09-14,Unknown Merchant 2,,415.96,UPI,Personal,Expense
+EXP0183,2026-09-08,Unknown Merchant 3,,581.22,UPI,Personal,Expense
